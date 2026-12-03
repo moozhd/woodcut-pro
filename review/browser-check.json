@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "browser": "149.0.7827.55",
+  "states": 141,
+  "widths": [
+    320,
+    390,
+    1440
+  ],
+  "localizedEntryFiles": 26,
+  "browserLocaleCases": 8,
+  "checks": [
+    "14-language selection",
+    "one visible article",
+    "section counts",
+    "no overflow",
+    "TOC anchors",
+    "cross-page language",
+    "direct file links",
+    "history",
+    "hash reload",
+    "no-JS fallback"
+  ],
+  "pageErrors": []
+}
